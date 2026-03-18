@@ -1,0 +1,6 @@
+{
+  "rewrites": [
+    { "source": "/api/webhook", "destination": "/api/webhook" },
+    { "source": "/api/token",   "destination": "/api/token"   }
+  ]
+}
